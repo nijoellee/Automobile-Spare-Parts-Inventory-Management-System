@@ -1,0 +1,84 @@
+2025-12-27T20:35:58.940+05:30  INFO 12636 --- [main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 21.0.9 with PID 12636 (started by ADMIN in C:\Users\ADMIN\Downloads\SpringBootProject\AutomobileSparePartsInventoryManagementSystem\springapp)
+2025-12-27T20:35:58.948+05:30  INFO 12636 --- [main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-27T20:36:00.502+05:30  INFO 12636 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-27T20:36:00.682+05:30  INFO 12636 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 162 ms. Found 5 JPA repository interfaces.
+2025-12-27T20:36:01.681+05:30  INFO 12636 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-27T20:36:01.764+05:30  INFO 12636 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-27T20:36:01.813+05:30  INFO 12636 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-27T20:36:02.446+05:30  INFO 12636 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-27T20:36:02.561+05:30  INFO 12636 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-27T20:36:03.647+05:30  INFO 12636 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@28e48b65
+2025-12-27T20:36:03.650+05:30  INFO 12636 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-27T20:36:04.315+05:30  INFO 12636 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-27T20:36:05.775+05:30  INFO 12636 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-27T20:36:05.915+05:30  INFO 12636 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T20:36:07.957+05:30  WARN 12636 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-27T20:36:09.357+05:30  INFO 12636 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-27T20:36:09.357+05:30  INFO 12636 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-27T20:36:09.373+05:30  INFO 12636 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 16 ms
+2025-12-27T20:36:09.457+05:30  INFO 12636 --- [main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 11.161 seconds (process running for 13.755)
+2025-12-27T20:36:10.876+05:30  WARN 12636 --- [main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public com.examly.springapp.model.Category com.examly.springapp.controller.CategoryController.addOneCategory(com.examly.springapp.model.Category)]
+2025-12-27T20:36:10.896+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:11.123+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:11.303+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:11.382+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:11.445+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:11.456+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:11.469+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:11.487+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:11.501+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:11.966+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:11.983+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.010+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.029+05:30  WARN 12636 --- [main] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2025-12-27T20:36:12.060+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.080+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.093+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.109+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.139+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.158+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.173+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.189+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.195+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.212+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.228+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.245+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.258+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.278+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.299+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.309+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.326+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.341+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.344+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.358+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.369+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.381+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.392+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.396+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.410+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.428+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.444+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.469+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.474+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.484+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.494+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.502+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.511+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.511+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.524+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.529+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.539+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : executing service method
+2025-12-27T20:36:12.544+05:30  INFO 12636 --- [main] com.examly.springapp.aop.LoggingAspect   : service method executed
+2025-12-27T20:36:12.693+05:30  INFO 12636 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-27T20:36:12.700+05:30  INFO 12636 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-27T20:36:12.722+05:30  INFO 12636 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
